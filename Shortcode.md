@@ -1,1 +1,1 @@
-.
+Place the shortcode **[getstorifyplugin_shortcode]** on the page where you want to display stories from getStorify.
