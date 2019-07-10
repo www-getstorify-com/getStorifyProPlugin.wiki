@@ -1,3 +1,4 @@
 ### Project Wiki
 
 * [Home](https://github.com/www-getstorify-com/getStorifyProPlugin/wiki)
+* [Getting Started](https://github.com/www-getstorify-com/getStorifyProPlugin/wiki/Getting-Started)
