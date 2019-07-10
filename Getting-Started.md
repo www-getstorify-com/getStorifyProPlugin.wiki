@@ -1,0 +1,1 @@
+Welcome to the documentation of getStorify Pro Plugin for WordPress.
