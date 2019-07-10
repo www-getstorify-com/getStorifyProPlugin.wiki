@@ -41,3 +41,21 @@ Example: Fetching stories of a group having id `gsGroup1`.
 ```
 [getstorifyplugin_shortcode view="GROUP" groupid="gsGroup1"]
 ```
+
+### Gallery - Stories
+
+Set the `view` attribute to `GALLERY_MASONRY_STORIES` and `posttype` to `IMAGE` in the shortcode and it will fetch all the image posts of your stories and prepare a gallery for you.
+
+Example: Creating IMAGE gallery
+
+```
+[getstorifyplugin_shortcode view="GALLERY_MASONRY_STORIES" posttype="IMAGE"]
+```
+
+### Gallery - Group Stories
+
+Set the `view` attribute to `GALLERY_MASONRY_GROUP_STORIES`, `posttype` to `IMAGE` and `groupid` to the id of the group and it will create a gallery using images of stories that are shared in the given group.
+
+```
+[getstorifyplugin_shortcode view="GALLERY_MASONRY_GROUP_STORIES" posttype="IMAGE" groupid="gsG123"]
+```
