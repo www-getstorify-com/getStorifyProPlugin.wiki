@@ -14,15 +14,15 @@ Use the following shortcode to fetch all the stories created by the user.
 
 Note! Stories that you have marked as PUBLISHED or added to a PUBLIC group will be shown.
 
-## Fetch stories
+### Fetch stories
 
-Set the `view` attribute and to `STORY` in the shortcode and it will return all the stories created by the user.
+Set the `view` attribute to `STORY` in the shortcode and it will return all the stories created by the user.
 
 ```
 [getstorifyplugin_shortcode view="STORY"]
 ```
 
-## Fetch specific story by storyid owned by the user
+### Fetch specific story by storyid owned by the user
 
 Set the `storyid` attribute in the shortcode and it will fetch the specific story.
 
