@@ -26,8 +26,18 @@ Set the `view` attribute to `STORY` in the shortcode and it will return all the 
 
 Set the `storyid` attribute in the shortcode and it will fetch the specific story.
 
-In the following example we are fetching story having id `gsStory1`.
+Example: Fetching story having id `gsStory1`.
 
 ```
 [getstorifyplugin_shortcode storyid="gsStory1"]
+```
+
+### Fetch all stories of a particular group owned by the user
+
+Set the `view` attribute to `GROUP` and `groupid` attribute to group id in the shortcode and it will fetch all the stories inside that group.
+
+Example: Fetching stories of a group having id `gsGroup1`.
+
+```
+[getstorifyplugin_shortcode view="GROUP" groupid="gsGroup1"]
 ```
