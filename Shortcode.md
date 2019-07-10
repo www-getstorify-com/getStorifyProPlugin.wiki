@@ -57,5 +57,7 @@ Example: Creating IMAGE gallery
 Set the `view` attribute to `GALLERY_MASONRY_GROUP_STORIES`, `posttype` to `IMAGE` and `groupid` to the id of the group and it will create a gallery using images of stories that are shared in the given group.
 
 ```
-[getstorifyplugin_shortcode view="GALLERY_MASONRY_GROUP_STORIES" posttype="IMAGE" groupid="gsG123"]
+[getstorifyplugin_shortcode view="GALLERY_MASONRY_GROUP_STORIES" posttype="IMAGE" groupid="gsGroup1"]
 ```
+
+You will also find configurations on the **getStorify Pro Plugin Configurations** page on your WordPress website when you install this plugin and log in to your admin dashboard.
