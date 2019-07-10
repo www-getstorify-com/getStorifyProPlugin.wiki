@@ -1,1 +1,1 @@
-.
+You must register page slug of your WordPress pages were you are using the getStorify Pro Plugin shortcode in the **getStorify Pro Plugin Configurations** page.
